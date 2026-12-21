@@ -37,7 +37,8 @@ Gold Star Schema Tables (dbt - models/gold/ -> SNOWFLAKE_LEARNING_DB.WALMART_GOL
 Automated Data Quality Tests (dbt test via models/gold/schema.yml)
         │
         ▼
-Interactive Python Reporting (Streamlit in Snowflake - reporting/streamlit_app.py)
+Python Notebook for Reporting - the charts.ipynb file is in \charts folder
+Successfully Investigated Interactive Python Reporting (Streamlit in Snowflake - reporting/streamlit_app.py)
 ```
 
 ## Project Structure
