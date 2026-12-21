@@ -114,7 +114,8 @@ Before powering downstream reports, the `WALMART_GOLD` star schema is verified w
 2. **Open dbt Workspace:** Open the project in Snowsight under **Workspaces**, ensuring `dbt_project.yml` and a workspace `profiles.yml` (targeting `SNOWFLAKE_LEARNING_DB.WALMART_GOLD`) sit in the dbt root folder.
 3. **Build Models:** Open any `.sql` model file to reveal the bottom dbt command bar, select **`Run`**, and execute to build the staging views and Gold tables.
 4. **Run Validation Tests:** Switch the bottom dbt command dropdown to **`Test`** and execute to run all `unique`, `not_null`, and `relationships` checks in `dbt/models/gold/schema.yml`. Inspect results in the **Output** and **DAG** tabs.
-5. **Launch the Report:** Navigate to **Projects > Streamlit**, create an app targeting `SNOWFLAKE_LEARNING_DB.WALMART_GOLD`, paste `reporting/streamlit_app.py`, and click **Run**.
+5. **Launch the Report:** Navigate to **charts folder, and click **Run**.
+6. The \images folder will show images of the data visualizations.
 
 
 
