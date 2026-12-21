@@ -1,0 +1,18 @@
+walmart_dbt/
+│
+├── dbt_project.yml
+│
+└── models/
+    │
+    ├── bronze/
+    │   └── sources.yml
+    │
+    ├── silver/
+    │   ├── stg_walmart_date.sql
+    │   ├── stg_walmart_store.sql
+    │   └── stg_walmart_sales.sql
+    │
+    └── gold/
+        ├── walmart_date_dim.sql
+        ├── walmart_store_dim.sql
+        └── walmart_fact.sql

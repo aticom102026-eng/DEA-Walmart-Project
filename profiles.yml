@@ -1,0 +1,11 @@
+walmart_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      role: ACCOUNTADMIN          # Replace with your active role if different
+      warehouse: COMPUTE_WH       # Replace with your warehouse name
+      database: SNOWFLAKE_LEARNING_DB
+      schema: WALMART_GOLD
+      threads: 4

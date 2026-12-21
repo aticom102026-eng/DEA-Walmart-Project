@@ -1,0 +1,1288 @@
+
+
+============================== 18:47:47.744115 | 689c097b-0382-468f-80cd-ea365c38ee7f ==============================
+[0m18:47:47.744115 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m18:47:47.745250 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_3g6pdg61', 'debug': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt ', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m18:47:47.959119 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m18:47:48.059506 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m18:47:48.610155 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m18:47:48.611958 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m18:47:49.877437 [error] [Dummy-1   ]: Encountered an error:
+Compilation Error
+  dbt found two sources with the name "walmart_bronze_WALMART_DATE_RAW".
+  
+  Since these resources have the same name, dbt will be unable to find the correct resource
+  when looking for source("walmart_bronze", "WALMART_DATE_RAW").
+  
+  To fix this, change the name of one of these resources:
+  - source.walmart_project.walmart_bronze.WALMART_DATE_RAW (models/bronze/sources.yml)
+  - source.walmart_project.walmart_bronze.WALMART_DATE_RAW (models/sources.yml)
+[0m18:47:49.879920 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.2177997, "process_in_blocks": "0", "process_kernel_time": 0.84, "process_mem_max_rss": "474400", "process_out_blocks": "0", "process_user_time": 5.09}
+[0m18:47:49.880799 [debug] [Dummy-1   ]: Command `cli run` failed at 18:47:49.880391 after 2.22 seconds
+[0m18:47:49.881501 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 18:48:25.266951 | 547c7f8a-7a5e-4ede-8a8b-7fc991c2a2c7 ==============================
+[0m18:48:25.266951 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m18:48:25.268008 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_cl0ijsv9', 'version_check': 'True', 'debug': 'False', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m18:48:25.476200 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m18:48:25.570593 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m18:48:26.107708 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m18:48:26.109430 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m18:48:27.343554 [error] [Dummy-1   ]: Encountered an error:
+Compilation Error
+  dbt found two sources with the name "walmart_bronze_WALMART_DATE_RAW".
+  
+  Since these resources have the same name, dbt will be unable to find the correct resource
+  when looking for source("walmart_bronze", "WALMART_DATE_RAW").
+  
+  To fix this, change the name of one of these resources:
+  - source.walmart_project.walmart_bronze.WALMART_DATE_RAW (models/bronze/sources.yml)
+  - source.walmart_project.walmart_bronze.WALMART_DATE_RAW (models/sources.yml)
+[0m18:48:27.345715 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.1606314, "process_in_blocks": "0", "process_kernel_time": 0.8, "process_mem_max_rss": "468240", "process_out_blocks": "0", "process_user_time": 4.69}
+[0m18:48:27.346420 [debug] [Dummy-1   ]: Command `cli run` failed at 18:48:27.346152 after 2.16 seconds
+[0m18:48:27.347050 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 18:57:12.878547 | 10a68d81-8209-4ad5-bae6-212419fbbfc8 ==============================
+[0m18:57:12.878547 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m18:57:12.879481 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_z7356rse', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m18:57:13.081059 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m18:57:13.174038 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m18:57:13.711022 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m18:57:13.712515 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m18:57:14.960795 [error] [Dummy-1   ]: Encountered an error:
+Compilation Error
+  Model 'model.walmart_project.stg_walmart_fact' (models/old-silver/stg_walmart_fact.sql) depends on a source named 'walmart_bronze.WALMART_FACT_RAW' which was not found
+[0m18:57:14.963063 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.1624963, "process_in_blocks": "0", "process_kernel_time": 0.87, "process_mem_max_rss": "465664", "process_out_blocks": "0", "process_user_time": 4.78}
+[0m18:57:14.963781 [debug] [Dummy-1   ]: Command `cli run` failed at 18:57:14.963494 after 2.16 seconds
+[0m18:57:14.964423 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:16:58.586644 | ff07b979-cec4-4f3d-8b53-9fbaeef579bb ==============================
+[0m19:16:58.586644 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:16:58.587484 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_7fnvdv9v', 'debug': 'False', 'warn_error': 'None', 'log_path': '/tmp/dbt/logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt ', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'False'}
+[0m19:16:58.773917 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:16:58.864670 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:16:59.408048 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:16:59.409973 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:17:00.569888 [error] [Dummy-1   ]: Encountered an error:
+Compilation Error
+  Model 'model.walmart_project.walmart_fact' (models/gold/walmart_fact.sql) depends on a node named 'stg_walmart_fact' which was not found
+[0m19:17:00.571729 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.058221, "process_in_blocks": "0", "process_kernel_time": 0.74, "process_mem_max_rss": "477056", "process_out_blocks": "0", "process_user_time": 4.42}
+[0m19:17:00.572388 [debug] [Dummy-1   ]: Command `cli run` failed at 19:17:00.572120 after 2.06 seconds
+[0m19:17:00.573025 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:18:12.617511 | b3593b2b-4b8a-406f-b054-3b579fce7829 ==============================
+[0m19:18:12.617511 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:18:12.618309 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_unv3cn8v', 'version_check': 'True', 'debug': 'False', 'log_path': '/tmp/dbt/logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt ', 'send_anonymous_usage_stats': 'False'}
+[0m19:18:12.804649 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:18:12.891935 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:18:13.445635 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:18:13.446873 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:18:14.633117 [error] [Dummy-1   ]: Encountered an error:
+Compilation Error
+  Model 'model.walmart_project.x-walmart_fact' (models/gold/x-walmart_fact.sql) depends on a node named 'stg_walmart_fact' which was not found
+[0m19:18:14.634904 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.091345, "process_in_blocks": "0", "process_kernel_time": 0.7, "process_mem_max_rss": "471644", "process_out_blocks": "0", "process_user_time": 4.5}
+[0m19:18:14.635548 [debug] [Dummy-1   ]: Command `cli run` failed at 19:18:14.635299 after 2.09 seconds
+[0m19:18:14.636088 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:19:59.988363 | 00e6bc0a-964f-42a3-a843-b46c2d82a685 ==============================
+[0m19:19:59.988363 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:19:59.989255 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_53ad554z', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m19:20:00.176123 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:20:00.264886 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:20:00.833767 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:20:00.834946 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:20:02.133639 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m19:20:02.219820 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:20:02.221838 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:20:02.264653 [info ] [Dummy-1   ]: Found 3 models, 6 sources, 474 macros
+[0m19:20:02.266689 [info ] [Dummy-1   ]: 
+[0m19:20:02.267178 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m19:20:02.267625 [info ] [Dummy-1   ]: 
+[0m19:20:02.268351 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m19:20:02.270627 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m19:20:02.356445 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m19:20:02.357121 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m19:20:02.357626 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:20:02.776433 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.419 seconds
+[0m19:20:02.783892 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m19:20:02.864779 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:20:02.865339 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m19:20:02.937001 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.071 seconds
+[0m19:20:02.941271 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:20:02.941746 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m19:20:03.059646 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.117 seconds
+[0m19:20:03.061635 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:20:03.062116 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m19:20:03.138272 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.076 seconds
+[0m19:20:03.154434 [debug] [Thread-2 (]: Began running node model.walmart_project.stg_department
+[0m19:20:03.155191 [info ] [Thread-2 (]: 1 of 1 START sql view model WALMART.stg_department ............................. [RUN]
+[0m19:20:03.155869 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.stg_department)
+[0m19:20:03.156387 [debug] [Thread-2 (]: Began compiling node model.walmart_project.stg_department
+[0m19:20:03.164832 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.stg_department"
+[0m19:20:03.165600 [debug] [Thread-2 (]: Began executing node model.walmart_project.stg_department
+[0m19:20:03.202623 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.stg_department"
+[0m19:20:03.203853 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.stg_department"
+[0m19:20:03.204420 [debug] [Thread-2 (]: On model.walmart_project.stg_department: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.stg_department"} */
+create or replace   view SNOWFLAKE_LEARNING_DB.WALMART.stg_department
+  
+   as (
+    
+
+SELECT
+    STORE::INT AS STORE_ID,
+    DEPT::INT AS DEPT_ID,
+    DATE AS SALES_DATE,
+    WEEKLY_SALES::NUMBER(18, 2) AS WEEKLY_SALES,
+    ISHOLIDAY AS IS_HOLIDAY
+
+FROM SNOWFLAKE_LEARNING_DB.WALMART.DEPARTMENT_RAW
+  );
+[0m19:20:03.506129 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.301 seconds
+[0m19:20:03.531493 [info ] [Thread-2 (]: 1 of 1 OK created sql view model WALMART.stg_department ........................ [[32mSUCCESS 1[0m in 0.37s]
+[0m19:20:03.532275 [debug] [Thread-2 (]: Finished running node model.walmart_project.stg_department
+[0m19:20:03.535399 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m19:20:03.535893 [debug] [Dummy-1   ]: Connection 'model.walmart_project.stg_department' was left open.
+[0m19:20:03.536367 [debug] [Dummy-1   ]: On model.walmart_project.stg_department: Close
+[0m19:20:03.536912 [info ] [Dummy-1   ]: 
+[0m19:20:03.537443 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.27 seconds (1.27s).
+[0m19:20:03.538318 [debug] [Dummy-1   ]: Command end result
+[0m19:20:03.560221 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:20:03.561959 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:20:03.567310 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m19:20:03.567782 [info ] [Dummy-1   ]: 
+[0m19:20:03.568416 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m19:20:03.568940 [info ] [Dummy-1   ]: 
+[0m19:20:03.569432 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m19:20:03.570968 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.6552722, "process_in_blocks": "0", "process_kernel_time": 0.72, "process_mem_max_rss": "541396", "process_out_blocks": "0", "process_user_time": 4.94}
+[0m19:20:03.571578 [debug] [Dummy-1   ]: Command `cli run` succeeded at 19:20:03.571341 after 3.66 seconds
+[0m19:20:03.572053 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:31:02.341726 | 50f4b269-b1a7-4a44-9267-eb64fa5bb440 ==============================
+[0m19:31:02.341726 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:31:02.342732 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': '/tmp/dbt_effective_profiles_c_pc6g_u', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'invocation_command': 'dbt ', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m19:31:02.551263 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:31:02.646275 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:31:03.191613 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:31:03.409325 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m19:31:03.410198 [debug] [Dummy-1   ]: Partial parsing: added file: walmart_project://models/silver/stg_store.sql
+[0m19:31:03.848380 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m19:31:03.940719 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:31:03.942971 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:31:03.987502 [info ] [Dummy-1   ]: Found 4 models, 6 sources, 474 macros
+[0m19:31:03.989742 [info ] [Dummy-1   ]: 
+[0m19:31:03.990323 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m19:31:03.990760 [info ] [Dummy-1   ]: 
+[0m19:31:03.991608 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m19:31:03.994438 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m19:31:04.102128 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m19:31:04.102783 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m19:31:04.103409 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:31:05.547429 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 1.444 seconds
+[0m19:31:05.555881 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m19:31:05.569383 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:31:05.570012 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m19:31:05.677370 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.107 seconds
+[0m19:31:05.682250 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:31:05.682830 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m19:31:05.881554 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.198 seconds
+[0m19:31:05.884053 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:31:05.884637 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m19:31:06.030336 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.145 seconds
+[0m19:31:06.048605 [debug] [Thread-2 (]: Began running node model.walmart_project.stg_store
+[0m19:31:06.049507 [info ] [Thread-2 (]: 1 of 1 START sql view model WALMART.stg_store .................................. [RUN]
+[0m19:31:06.050324 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.stg_store)
+[0m19:31:06.050962 [debug] [Thread-2 (]: Began compiling node model.walmart_project.stg_store
+[0m19:31:06.060503 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.stg_store"
+[0m19:31:06.061390 [debug] [Thread-2 (]: Began executing node model.walmart_project.stg_store
+[0m19:31:06.103513 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.stg_store"
+[0m19:31:06.104832 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.stg_store"
+[0m19:31:06.105462 [debug] [Thread-2 (]: On model.walmart_project.stg_store: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.stg_store"} */
+create or replace   view SNOWFLAKE_LEARNING_DB.WALMART.stg_store
+  
+   as (
+    
+
+SELECT *
+FROM SNOWFLAKE_LEARNING_DB.WALMART.STORES_RAW
+
+
+DESCRIBE TABLE SNOWFLAKE_LEARNING_DB.WALMART.STORES_RAW;
+[0m19:31:06.255472 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c924f3-030a-8735-0014-15ce0006a5c6
+[0m19:31:06.256145 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 10 at position 9 unexpected 'TABLE'.
+[0m19:31:06.260694 [debug] [Thread-2 (]: Database Error in model stg_store (models/silver/stg_store.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 10 at position 9 unexpected 'TABLE'.
+  compiled code at target/run/walmart_project/models/silver/stg_store.sql
+[0m19:31:06.263788 [error] [Thread-2 (]: 1 of 1 ERROR creating sql view model WALMART.stg_store ......................... [[31mERROR[0m in 0.21s]
+[0m19:31:06.264648 [debug] [Thread-2 (]: Finished running node model.walmart_project.stg_store
+[0m19:31:06.265498 [debug] [Thread-12 ]: Marking all children of 'model.walmart_project.stg_store' to be skipped because of status 'error'.  Reason: Database Error in model stg_store (models/silver/stg_store.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 10 at position 9 unexpected 'TABLE'.
+  compiled code at target/run/walmart_project/models/silver/stg_store.sql.
+[0m19:31:06.269761 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m19:31:06.270330 [debug] [Dummy-1   ]: Connection 'model.walmart_project.stg_store' was left open.
+[0m19:31:06.270818 [debug] [Dummy-1   ]: On model.walmart_project.stg_store: Close
+[0m19:31:06.271425 [info ] [Dummy-1   ]: 
+[0m19:31:06.271914 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 2.28 seconds (2.28s).
+[0m19:31:06.272771 [debug] [Dummy-1   ]: Command end result
+[0m19:31:06.296593 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:31:06.298810 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:31:06.305495 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m19:31:06.306030 [info ] [Dummy-1   ]: 
+[0m19:31:06.306646 [info ] [Dummy-1   ]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m19:31:06.307262 [info ] [Dummy-1   ]: 
+[0m19:31:06.307903 [error] [Dummy-1   ]:   Database Error in model stg_store (models/silver/stg_store.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 10 at position 9 unexpected 'TABLE'.
+  compiled code at target/run/walmart_project/models/silver/stg_store.sql
+[0m19:31:06.308368 [info ] [Dummy-1   ]: 
+[0m19:31:06.308844 [info ] [Dummy-1   ]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 TOTAL=1
+[0m19:31:06.310671 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 4.049995, "process_in_blocks": "0", "process_kernel_time": 0.89, "process_mem_max_rss": "546736", "process_out_blocks": "0", "process_user_time": 4.68}
+[0m19:31:06.311503 [debug] [Dummy-1   ]: Command `cli run` failed at 19:31:06.311199 after 4.05 seconds
+[0m19:31:06.312112 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:41:22.607771 | 370ad70d-90e2-41bb-88f7-7d8daa3344a0 ==============================
+[0m19:41:22.607771 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:41:22.608856 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_xyb2cmxo', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'invocation_command': 'dbt ', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m19:41:22.821643 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:41:22.920414 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:41:23.479013 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:41:23.702377 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 1 files added, 1 files changed.
+[0m19:41:23.703274 [debug] [Dummy-1   ]: Partial parsing: added file: walmart_project://models/silver/stg_fact.sql
+[0m19:41:23.704031 [debug] [Dummy-1   ]: Partial parsing: updated file: walmart_project://models/silver/stg_store.sql
+[0m19:41:24.154579 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m19:41:24.245854 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:41:24.248155 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:41:24.296417 [info ] [Dummy-1   ]: Found 5 models, 6 sources, 474 macros
+[0m19:41:24.298875 [info ] [Dummy-1   ]: 
+[0m19:41:24.299537 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m19:41:24.300009 [info ] [Dummy-1   ]: 
+[0m19:41:24.300924 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m19:41:24.303886 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m19:41:24.410179 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m19:41:24.410862 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m19:41:24.411432 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:41:24.787524 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.376 seconds
+[0m19:41:24.796198 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m19:41:24.810295 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:41:24.810964 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m19:41:24.883975 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.072 seconds
+[0m19:41:24.888959 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:41:24.889612 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m19:41:24.977749 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.087 seconds
+[0m19:41:24.980182 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:41:24.980909 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m19:41:25.048554 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.067 seconds
+[0m19:41:25.067381 [debug] [Thread-2 (]: Began running node model.walmart_project.stg_fact
+[0m19:41:25.068368 [info ] [Thread-2 (]: 1 of 1 START sql view model WALMART.stg_fact ................................... [RUN]
+[0m19:41:25.069219 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.stg_fact)
+[0m19:41:25.069836 [debug] [Thread-2 (]: Began compiling node model.walmart_project.stg_fact
+[0m19:41:25.079426 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.stg_fact"
+[0m19:41:25.080435 [debug] [Thread-2 (]: Began executing node model.walmart_project.stg_fact
+[0m19:41:25.126113 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.stg_fact"
+[0m19:41:25.127527 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.stg_fact"
+[0m19:41:25.128178 [debug] [Thread-2 (]: On model.walmart_project.stg_fact: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.stg_fact"} */
+create or replace   view SNOWFLAKE_LEARNING_DB.WALMART.stg_fact
+  
+   as (
+    
+
+SELECT
+    STORE::INT AS STORE_ID,
+    DATE AS FACT_DATE
+
+FROM SNOWFLAKE_LEARNING_DB.WALMART.FACT_RAW
+  );
+[0m19:41:25.365428 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.236 seconds
+[0m19:41:25.392729 [info ] [Thread-2 (]: 1 of 1 OK created sql view model WALMART.stg_fact .............................. [[32mSUCCESS 1[0m in 0.32s]
+[0m19:41:25.393681 [debug] [Thread-2 (]: Finished running node model.walmart_project.stg_fact
+[0m19:41:25.397680 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m19:41:25.398301 [debug] [Dummy-1   ]: Connection 'model.walmart_project.stg_fact' was left open.
+[0m19:41:25.398858 [debug] [Dummy-1   ]: On model.walmart_project.stg_fact: Close
+[0m19:41:25.399401 [info ] [Dummy-1   ]: 
+[0m19:41:25.399938 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.10 seconds (1.10s).
+[0m19:41:25.400906 [debug] [Dummy-1   ]: Command end result
+[0m19:41:25.423940 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:41:25.426309 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:41:25.433233 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m19:41:25.433804 [info ] [Dummy-1   ]: 
+[0m19:41:25.434482 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m19:41:25.434983 [info ] [Dummy-1   ]: 
+[0m19:41:25.435519 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m19:41:25.437549 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.9116035, "process_in_blocks": "0", "process_kernel_time": 0.99, "process_mem_max_rss": "549304", "process_out_blocks": "0", "process_user_time": 4.58}
+[0m19:41:25.438364 [debug] [Dummy-1   ]: Command `cli run` succeeded at 19:41:25.438070 after 2.91 seconds
+[0m19:41:25.438981 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:41:48.953625 | 4954dc17-cbb5-499e-88f5-50676a6c2a7c ==============================
+[0m19:41:48.953625 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:41:48.954710 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_mucqk75e', 'version_check': 'True', 'debug': 'False', 'log_path': '/tmp/dbt/logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt ', 'send_anonymous_usage_stats': 'False'}
+[0m19:41:49.175397 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:41:49.279886 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:41:49.823670 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:41:50.065525 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:41:50.066320 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:41:50.075046 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m19:41:50.281865 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:41:50.284574 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:41:50.339016 [info ] [Dummy-1   ]: Found 5 models, 6 sources, 474 macros
+[0m19:41:50.341985 [info ] [Dummy-1   ]: 
+[0m19:41:50.342697 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m19:41:50.343263 [info ] [Dummy-1   ]: 
+[0m19:41:50.344199 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m19:41:50.347079 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m19:41:50.455318 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m19:41:50.456017 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m19:41:50.456749 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:41:50.857102 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.400 seconds
+[0m19:41:50.866310 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m19:41:50.881204 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:41:50.881925 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m19:41:50.948260 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.066 seconds
+[0m19:41:50.953513 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:41:50.954181 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m19:41:51.055555 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.101 seconds
+[0m19:41:51.058387 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m19:41:51.059051 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m19:41:51.121789 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.062 seconds
+[0m19:41:51.143527 [debug] [Thread-2 (]: Began running node model.walmart_project.stg_store
+[0m19:41:51.144682 [info ] [Thread-2 (]: 1 of 1 START sql view model WALMART.stg_store .................................. [RUN]
+[0m19:41:51.145660 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.stg_store)
+[0m19:41:51.146308 [debug] [Thread-2 (]: Began compiling node model.walmart_project.stg_store
+[0m19:41:51.156352 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.stg_store"
+[0m19:41:51.157434 [debug] [Thread-2 (]: Began executing node model.walmart_project.stg_store
+[0m19:41:51.203233 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.stg_store"
+[0m19:41:51.205116 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.stg_store"
+[0m19:41:51.205869 [debug] [Thread-2 (]: On model.walmart_project.stg_store: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.stg_store"} */
+create or replace   view SNOWFLAKE_LEARNING_DB.WALMART.stg_store
+  
+   as (
+    
+
+SELECT
+    STORE::INT AS STORE_ID,
+    TYPE AS STORE_TYPE,
+    SIZE AS STORE_SIZE
+
+FROM SNOWFLAKE_LEARNING_DB.WALMART.STORES_RAW
+  );
+[0m19:41:51.511067 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.304 seconds
+[0m19:41:51.539729 [info ] [Thread-2 (]: 1 of 1 OK created sql view model WALMART.stg_store ............................. [[32mSUCCESS 1[0m in 0.39s]
+[0m19:41:51.540863 [debug] [Thread-2 (]: Finished running node model.walmart_project.stg_store
+[0m19:41:51.544871 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m19:41:51.545515 [debug] [Dummy-1   ]: Connection 'model.walmart_project.stg_store' was left open.
+[0m19:41:51.546054 [debug] [Dummy-1   ]: On model.walmart_project.stg_store: Close
+[0m19:41:51.546591 [info ] [Dummy-1   ]: 
+[0m19:41:51.547129 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.20 seconds (1.20s).
+[0m19:41:51.548008 [debug] [Dummy-1   ]: Command end result
+[0m19:41:51.573345 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:41:51.575849 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:41:51.583261 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m19:41:51.583912 [info ] [Dummy-1   ]: 
+[0m19:41:51.584745 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m19:41:51.585290 [info ] [Dummy-1   ]: 
+[0m19:41:51.585816 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m19:41:51.587998 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.720515, "process_in_blocks": "0", "process_kernel_time": 0.95, "process_mem_max_rss": "493204", "process_out_blocks": "0", "process_user_time": 4.53}
+[0m19:41:51.588940 [debug] [Dummy-1   ]: Command `cli run` succeeded at 19:41:51.588595 after 2.72 seconds
+[0m19:41:51.589621 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:13:05.828796 | 0a25fa50-980e-4426-ae5a-3bb558409fd5 ==============================
+[0m20:13:05.828796 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:13:05.829815 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_xs2qn4dy', 'debug': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'False'}
+[0m20:13:06.028270 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:13:06.122896 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:13:06.661247 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:13:06.876882 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:13:06.877914 [debug] [Dummy-1   ]: Partial parsing: updated file: walmart_project://models/silver/stg_fact.sql
+[0m20:13:07.287826 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:13:07.375175 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:13:07.377153 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:13:07.420530 [info ] [Dummy-1   ]: Found 5 models, 6 sources, 474 macros
+[0m20:13:07.422927 [info ] [Dummy-1   ]: 
+[0m20:13:07.423581 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:13:07.424017 [info ] [Dummy-1   ]: 
+[0m20:13:07.424770 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:13:07.427467 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:13:07.534135 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:13:07.534786 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:13:07.535357 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:13:08.500976 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.965 seconds
+[0m20:13:08.509186 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m20:13:08.522619 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:13:08.523229 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:13:08.589929 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.066 seconds
+[0m20:13:08.594501 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:13:08.595067 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:13:08.714756 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.119 seconds
+[0m20:13:08.717100 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:13:08.717754 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:13:08.797605 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.079 seconds
+[0m20:13:08.816032 [debug] [Thread-2 (]: Began running node model.walmart_project.stg_fact
+[0m20:13:08.816903 [info ] [Thread-2 (]: 1 of 1 START sql view model WALMART.stg_fact ................................... [RUN]
+[0m20:13:08.817726 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.stg_fact)
+[0m20:13:08.818309 [debug] [Thread-2 (]: Began compiling node model.walmart_project.stg_fact
+[0m20:13:08.827423 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.stg_fact"
+[0m20:13:08.828233 [debug] [Thread-2 (]: Began executing node model.walmart_project.stg_fact
+[0m20:13:08.870175 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.stg_fact"
+[0m20:13:08.871565 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.stg_fact"
+[0m20:13:08.872173 [debug] [Thread-2 (]: On model.walmart_project.stg_fact: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.stg_fact"} */
+create or replace   view SNOWFLAKE_LEARNING_DB.WALMART.stg_fact
+  
+   as (
+    
+
+SELECT
+    STORE_ID,
+    FACT_DATE,
+    TEMPERATURE,
+    FUEL_PRICE,
+    MARKDOWN1,
+    MARKDOWN2,
+    MARKDOWN3,
+    MARKDOWN4,
+    MARKDOWN5,
+    CPI,
+    UNEMPLOYMENT,
+    ISHOLIDAY AS IS_HOLIDAY
+FROM SNOWFLAKE_LEARNING_DB.WALMART.FACT_RAW
+  );
+[0m20:13:08.990952 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c9251d-030a-8792-0014-15ce000703b2
+[0m20:13:08.991590 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 000904 (42000): SQL compilation error: error line 7 at position 4
+invalid identifier 'STORE_ID'
+[0m20:13:08.996001 [debug] [Thread-2 (]: Database Error in model stg_fact (models/silver/stg_fact.sql)
+  000904 (42000): SQL compilation error: error line 7 at position 4
+  invalid identifier 'STORE_ID'
+  compiled code at target/run/walmart_project/models/silver/stg_fact.sql
+[0m20:13:08.998926 [error] [Thread-2 (]: 1 of 1 ERROR creating sql view model WALMART.stg_fact .......................... [[31mERROR[0m in 0.18s]
+[0m20:13:08.999726 [debug] [Thread-2 (]: Finished running node model.walmart_project.stg_fact
+[0m20:13:09.000535 [debug] [Thread-12 ]: Marking all children of 'model.walmart_project.stg_fact' to be skipped because of status 'error'.  Reason: Database Error in model stg_fact (models/silver/stg_fact.sql)
+  000904 (42000): SQL compilation error: error line 7 at position 4
+  invalid identifier 'STORE_ID'
+  compiled code at target/run/walmart_project/models/silver/stg_fact.sql.
+[0m20:13:09.004877 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:13:09.005425 [debug] [Dummy-1   ]: Connection 'model.walmart_project.stg_fact' was left open.
+[0m20:13:09.006051 [debug] [Dummy-1   ]: On model.walmart_project.stg_fact: Close
+[0m20:13:09.006553 [info ] [Dummy-1   ]: 
+[0m20:13:09.007048 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.58 seconds (1.58s).
+[0m20:13:09.007852 [debug] [Dummy-1   ]: Command end result
+[0m20:13:09.029985 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:13:09.032020 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:13:09.038381 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:13:09.038910 [info ] [Dummy-1   ]: 
+[0m20:13:09.039529 [info ] [Dummy-1   ]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:13:09.040014 [info ] [Dummy-1   ]: 
+[0m20:13:09.040562 [error] [Dummy-1   ]:   Database Error in model stg_fact (models/silver/stg_fact.sql)
+  000904 (42000): SQL compilation error: error line 7 at position 4
+  invalid identifier 'STORE_ID'
+  compiled code at target/run/walmart_project/models/silver/stg_fact.sql
+[0m20:13:09.040976 [info ] [Dummy-1   ]: 
+[0m20:13:09.041417 [info ] [Dummy-1   ]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 TOTAL=1
+[0m20:13:09.043364 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 3.2926462, "process_in_blocks": "0", "process_kernel_time": 0.96, "process_mem_max_rss": "531016", "process_out_blocks": "0", "process_user_time": 4.37}
+[0m20:13:09.043993 [debug] [Dummy-1   ]: Command `cli run` failed at 20:13:09.043746 after 3.29 seconds
+[0m20:13:09.044540 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:16:58.411539 | 5218b310-5284-40b1-8ad0-f4c216c0a86e ==============================
+[0m20:16:58.411539 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:16:58.412430 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/tmp/dbt/logs', 'debug': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_88rvjpyo', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m20:16:58.609255 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:16:58.700265 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:16:59.229362 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:16:59.452522 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:16:59.453356 [debug] [Dummy-1   ]: Partial parsing: updated file: walmart_project://models/silver/stg_fact.sql
+[0m20:16:59.860619 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:16:59.947954 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:16:59.949979 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:16:59.992475 [info ] [Dummy-1   ]: Found 5 models, 6 sources, 474 macros
+[0m20:16:59.994833 [info ] [Dummy-1   ]: 
+[0m20:16:59.995403 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:16:59.995862 [info ] [Dummy-1   ]: 
+[0m20:16:59.996613 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:16:59.999273 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:17:00.102116 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:17:00.102765 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:17:00.103257 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:17:00.493620 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.390 seconds
+[0m20:17:00.501691 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m20:17:00.514852 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:17:00.515440 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:17:00.588972 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.073 seconds
+[0m20:17:00.593612 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:17:00.594180 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:17:00.707118 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.112 seconds
+[0m20:17:00.709565 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:17:00.710135 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:17:00.772846 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.062 seconds
+[0m20:17:00.791932 [debug] [Thread-2 (]: Began running node model.walmart_project.stg_fact
+[0m20:17:00.792840 [info ] [Thread-2 (]: 1 of 1 START sql view model WALMART.stg_fact ................................... [RUN]
+[0m20:17:00.793653 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.stg_fact)
+[0m20:17:00.794236 [debug] [Thread-2 (]: Began compiling node model.walmart_project.stg_fact
+[0m20:17:00.803205 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.stg_fact"
+[0m20:17:00.804021 [debug] [Thread-2 (]: Began executing node model.walmart_project.stg_fact
+[0m20:17:00.846109 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.stg_fact"
+[0m20:17:00.847505 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.stg_fact"
+[0m20:17:00.848084 [debug] [Thread-2 (]: On model.walmart_project.stg_fact: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.stg_fact"} */
+create or replace   view SNOWFLAKE_LEARNING_DB.WALMART.stg_fact
+  
+   as (
+    
+
+SELECT
+    STORE::INT AS STORE_ID,
+    DATE AS FACT_DATE,
+    TEMPERATURE,
+    FUEL_PRICE,
+    MARKDOWN1,
+    MARKDOWN2,
+    MARKDOWN3,
+    MARKDOWN4,
+    MARKDOWN5,
+    CPI,
+    UNEMPLOYMENT,
+    ISHOLIDAY AS IS_HOLIDAY
+FROM SNOWFLAKE_LEARNING_DB.WALMART.FACT_RAW
+  );
+[0m20:17:01.155921 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.307 seconds
+[0m20:17:01.184219 [info ] [Thread-2 (]: 1 of 1 OK created sql view model WALMART.stg_fact .............................. [[32mSUCCESS 1[0m in 0.39s]
+[0m20:17:01.185102 [debug] [Thread-2 (]: Finished running node model.walmart_project.stg_fact
+[0m20:17:01.188690 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:17:01.189278 [debug] [Dummy-1   ]: Connection 'model.walmart_project.stg_fact' was left open.
+[0m20:17:01.190039 [debug] [Dummy-1   ]: On model.walmart_project.stg_fact: Close
+[0m20:17:01.190558 [info ] [Dummy-1   ]: 
+[0m20:17:01.191129 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.19 seconds (1.19s).
+[0m20:17:01.191987 [debug] [Dummy-1   ]: Command end result
+[0m20:17:01.214583 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:17:01.216640 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:17:01.223100 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:17:01.223608 [info ] [Dummy-1   ]: 
+[0m20:17:01.224235 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m20:17:01.224749 [info ] [Dummy-1   ]: 
+[0m20:17:01.225277 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m20:17:01.227177 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.892019, "process_in_blocks": "0", "process_kernel_time": 0.93, "process_mem_max_rss": "546992", "process_out_blocks": "0", "process_user_time": 4.35}
+[0m20:17:01.227814 [debug] [Dummy-1   ]: Command `cli run` succeeded at 20:17:01.227560 after 2.89 seconds
+[0m20:17:01.228338 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:26:12.198591 | 1b5b0d76-4a72-4d31-b5b5-29e48db8b44b ==============================
+[0m20:26:12.198591 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:26:12.199552 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_01vjkgc0', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m20:26:12.409518 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:26:12.507452 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:26:13.038294 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:26:13.269317 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 3 files added, 0 files changed.
+[0m20:26:13.270119 [debug] [Dummy-1   ]: Partial parsing: added file: walmart_project://models/gold/walmart_store_dim.sql
+[0m20:26:13.270669 [debug] [Dummy-1   ]: Partial parsing: added file: walmart_project://models/gold/walmart_date_dim.sql
+[0m20:26:13.271164 [debug] [Dummy-1   ]: Partial parsing: added file: walmart_project://models/gold/walmart_fact_table.sql
+[0m20:26:13.711266 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:26:13.801237 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:26:13.803474 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:26:13.847967 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m20:26:13.850446 [info ] [Dummy-1   ]: 
+[0m20:26:13.851018 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:26:13.851458 [info ] [Dummy-1   ]: 
+[0m20:26:13.852213 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:26:13.854773 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:26:13.957562 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:26:13.958242 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:26:13.958765 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:26:14.343549 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.385 seconds
+[0m20:26:14.346096 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now create_SNOWFLAKE_LEARNING_DB_WALMART_gold)
+[0m20:26:14.346935 [debug] [ThreadPool]: Creating schema "database: "SNOWFLAKE_LEARNING_DB"
+schema: "WALMART_gold"
+"
+[0m20:26:14.353942 [debug] [ThreadPool]: Using snowflake connection "create_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:26:14.354546 [debug] [ThreadPool]: On create_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "create_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+create schema if not exists SNOWFLAKE_LEARNING_DB.WALMART_gold
+[0m20:26:14.449411 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.094 seconds
+[0m20:26:14.458067 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_SNOWFLAKE_LEARNING_DB_WALMART_gold, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m20:26:14.460220 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB_WALMART_gold'
+[0m20:26:14.473930 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:26:14.479586 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:26:14.480169 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:26:14.480778 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:26:14.481663 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:26:14.561063 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.080 seconds
+[0m20:26:14.565922 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:26:14.566522 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:26:14.659250 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.092 seconds
+[0m20:26:14.662174 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:26:14.662759 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:26:14.741346 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.078 seconds
+[0m20:26:14.863273 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.381 seconds
+[0m20:26:14.865538 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:26:14.866144 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART_gold
+    limit 10000
+    
+;
+[0m20:26:14.923718 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.057 seconds
+[0m20:26:14.925873 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:26:14.926405 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:26:14.984458 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.057 seconds
+[0m20:26:15.001642 [debug] [Thread-2 (]: Began running node model.walmart_project.walmart_store_dim
+[0m20:26:15.002547 [info ] [Thread-2 (]: 1 of 1 START sql table model WALMART_gold.walmart_store_dim .................... [RUN]
+[0m20:26:15.003255 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.walmart_store_dim)
+[0m20:26:15.003769 [debug] [Thread-2 (]: Began compiling node model.walmart_project.walmart_store_dim
+[0m20:26:15.013390 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.walmart_store_dim"
+[0m20:26:15.014283 [debug] [Thread-2 (]: Began executing node model.walmart_project.walmart_store_dim
+[0m20:26:15.048193 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.walmart_store_dim"
+[0m20:26:15.049536 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.walmart_store_dim"
+[0m20:26:15.050123 [debug] [Thread-2 (]: On model.walmart_project.walmart_store_dim: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.walmart_store_dim"} */
+create or replace transient table SNOWFLAKE_LEARNING_DB.WALMART_gold.walmart_store_dim
+         as
+        (
+
+SELECT DISTINCT
+    STORE_ID,
+    STORE_TYPE,
+    STORE_SIZE
+FROM SNOWFLAKE_LEARNING_DB.WALMART.stg_store
+        );
+[0m20:26:16.022071 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.971 seconds
+[0m20:26:16.047648 [info ] [Thread-2 (]: 1 of 1 OK created sql table model WALMART_gold.walmart_store_dim ............... [[32mSUCCESS 1[0m in 1.04s]
+[0m20:26:16.048500 [debug] [Thread-2 (]: Finished running node model.walmart_project.walmart_store_dim
+[0m20:26:16.052091 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:26:16.052751 [debug] [Dummy-1   ]: Connection 'model.walmart_project.walmart_store_dim' was left open.
+[0m20:26:16.053292 [debug] [Dummy-1   ]: On model.walmart_project.walmart_store_dim: Close
+[0m20:26:16.053762 [debug] [Dummy-1   ]: Connection 'list_SNOWFLAKE_LEARNING_DB_WALMART_gold' was left open.
+[0m20:26:16.054190 [debug] [Dummy-1   ]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: Close
+[0m20:26:16.054652 [info ] [Dummy-1   ]: 
+[0m20:26:16.055140 [info ] [Dummy-1   ]: Finished running 1 table model in 0 hours 0 minutes and 2.20 seconds (2.20s).
+[0m20:26:16.055947 [debug] [Dummy-1   ]: Command end result
+[0m20:26:16.080243 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:26:16.082412 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:26:16.089066 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:26:16.089604 [info ] [Dummy-1   ]: 
+[0m20:26:16.090233 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m20:26:16.090700 [info ] [Dummy-1   ]: 
+[0m20:26:16.091170 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m20:26:16.092958 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.9760377, "process_in_blocks": "0", "process_kernel_time": 0.95, "process_mem_max_rss": "540620", "process_out_blocks": "0", "process_user_time": 4.49}
+[0m20:26:16.093560 [debug] [Dummy-1   ]: Command `cli run` succeeded at 20:26:16.093311 after 3.98 seconds
+[0m20:26:16.094101 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:31:18.663225 | e24a4e98-94cf-438a-8907-a60ad3f5dd1d ==============================
+[0m20:31:18.663225 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:31:18.664143 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'debug': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_8_k6ao42', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt ', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m20:31:18.864780 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:31:18.957711 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:31:19.482411 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:31:19.695230 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:31:19.696094 [debug] [Dummy-1   ]: Partial parsing: updated file: walmart_project://models/gold/walmart_fact_table.sql
+[0m20:31:20.103574 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:31:20.191756 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:31:20.193834 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:31:20.238133 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m20:31:20.240357 [info ] [Dummy-1   ]: 
+[0m20:31:20.240960 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:31:20.241370 [info ] [Dummy-1   ]: 
+[0m20:31:20.242104 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:31:20.245676 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:31:20.351051 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:31:20.351701 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:31:20.352224 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:31:20.741970 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.390 seconds
+[0m20:31:20.750398 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART_gold)
+[0m20:31:20.752291 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB_WALMART'
+[0m20:31:20.765472 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:31:20.769278 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:31:20.769856 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:31:20.770356 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:31:20.771201 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:31:20.835331 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.064 seconds
+[0m20:31:20.840013 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:31:20.848674 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART_gold
+    limit 10000
+    
+;
+[0m20:31:20.936423 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.087 seconds
+[0m20:31:20.938724 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:31:20.939270 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:31:21.014725 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.075 seconds
+[0m20:31:21.180239 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.409 seconds
+[0m20:31:21.182430 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:31:21.182975 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:31:21.268395 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.085 seconds
+[0m20:31:21.270760 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:31:21.271294 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:31:21.345148 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.073 seconds
+[0m20:31:21.363060 [debug] [Thread-2 (]: Began running node model.walmart_project.walmart_fact_table
+[0m20:31:21.363908 [info ] [Thread-2 (]: 1 of 1 START sql table model WALMART_gold.walmart_fact_table ................... [RUN]
+[0m20:31:21.364678 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.walmart_fact_table)
+[0m20:31:21.365246 [debug] [Thread-2 (]: Began compiling node model.walmart_project.walmart_fact_table
+[0m20:31:21.375873 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.walmart_fact_table"
+[0m20:31:21.376745 [debug] [Thread-2 (]: Began executing node model.walmart_project.walmart_fact_table
+[0m20:31:21.410607 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.walmart_fact_table"
+[0m20:31:21.411892 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.walmart_fact_table"
+[0m20:31:21.412489 [debug] [Thread-2 (]: On model.walmart_project.walmart_fact_table: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.walmart_fact_table"} */
+create or replace transient table SNOWFLAKE_LEARNING_DB.WALMART_gold.walmart_fact_table
+         as
+        (
+
+SELECT
+    STORE_ID,
+    DEPT_ID,
+    SALES_DATE AS DATE_KEY,
+    WEEKLY_SALES,
+    IS_HOLIDAY
+FROM SNOWFLAKE_LEARNING_DB.WALMART.stg_department
+        );
+[0m20:31:22.596389 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.183 seconds
+[0m20:31:22.620110 [info ] [Thread-2 (]: 1 of 1 OK created sql table model WALMART_gold.walmart_fact_table .............. [[32mSUCCESS 1[0m in 1.25s]
+[0m20:31:22.621017 [debug] [Thread-2 (]: Finished running node model.walmart_project.walmart_fact_table
+[0m20:31:22.624399 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:31:22.624989 [debug] [Dummy-1   ]: Connection 'list_SNOWFLAKE_LEARNING_DB_WALMART_gold' was left open.
+[0m20:31:22.625433 [debug] [Dummy-1   ]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: Close
+[0m20:31:22.625846 [debug] [Dummy-1   ]: Connection 'model.walmart_project.walmart_fact_table' was left open.
+[0m20:31:22.626247 [debug] [Dummy-1   ]: On model.walmart_project.walmart_fact_table: Close
+[0m20:31:22.626685 [info ] [Dummy-1   ]: 
+[0m20:31:22.627129 [info ] [Dummy-1   ]: Finished running 1 table model in 0 hours 0 minutes and 2.38 seconds (2.38s).
+[0m20:31:22.627912 [debug] [Dummy-1   ]: Command end result
+[0m20:31:22.651767 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:31:22.653856 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:31:22.659908 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:31:22.660390 [info ] [Dummy-1   ]: 
+[0m20:31:22.661073 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m20:31:22.661538 [info ] [Dummy-1   ]: 
+[0m20:31:22.662023 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m20:31:22.663689 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 4.077724, "process_in_blocks": "0", "process_kernel_time": 0.88, "process_mem_max_rss": "542224", "process_out_blocks": "0", "process_user_time": 4.45}
+[0m20:31:22.664288 [debug] [Dummy-1   ]: Command `cli run` succeeded at 20:31:22.664049 after 4.08 seconds
+[0m20:31:22.664856 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:33:29.099508 | 67965599-6f14-4f29-9cd3-7ae9d056d95a ==============================
+[0m20:33:29.099508 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:33:29.100496 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_1cuklt6o', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt ', 'send_anonymous_usage_stats': 'False'}
+[0m20:33:29.306647 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:33:29.403257 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:33:29.943596 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:33:30.168571 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:33:30.169346 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:33:30.177411 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:33:30.358567 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:33:30.360813 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:33:30.407616 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m20:33:30.410166 [info ] [Dummy-1   ]: 
+[0m20:33:30.410830 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:33:30.411309 [info ] [Dummy-1   ]: 
+[0m20:33:30.412143 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:33:30.414713 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:33:30.520371 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:33:30.521085 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:33:30.521652 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:33:30.994917 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.473 seconds
+[0m20:33:31.003621 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART_gold)
+[0m20:33:31.005783 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB_WALMART'
+[0m20:33:31.019787 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:33:31.023971 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:33:31.024683 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:33:31.025233 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:33:31.026118 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:33:31.093945 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.068 seconds
+[0m20:33:31.098762 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:33:31.099326 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART_gold
+    limit 10000
+    
+;
+[0m20:33:31.179349 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.079 seconds
+[0m20:33:31.181687 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:33:31.182277 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:33:31.239600 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.057 seconds
+[0m20:33:31.385862 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.360 seconds
+[0m20:33:31.387938 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:33:31.388478 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:33:31.482386 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.093 seconds
+[0m20:33:31.484582 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:33:31.485217 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:33:31.554565 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.069 seconds
+[0m20:33:31.573585 [debug] [Thread-2 (]: Began running node model.walmart_project.walmart_date_dim
+[0m20:33:31.574432 [info ] [Thread-2 (]: 1 of 1 START sql table model WALMART_gold.walmart_date_dim ..................... [RUN]
+[0m20:33:31.575153 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART_gold, now model.walmart_project.walmart_date_dim)
+[0m20:33:31.575689 [debug] [Thread-2 (]: Began compiling node model.walmart_project.walmart_date_dim
+[0m20:33:31.585207 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.walmart_date_dim"
+[0m20:33:31.586048 [debug] [Thread-2 (]: Began executing node model.walmart_project.walmart_date_dim
+[0m20:33:31.621817 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.walmart_date_dim"
+[0m20:33:31.623410 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.walmart_date_dim"
+[0m20:33:31.624005 [debug] [Thread-2 (]: On model.walmart_project.walmart_date_dim: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.walmart_date_dim"} */
+create or replace transient table SNOWFLAKE_LEARNING_DB.WALMART_gold.walmart_date_dim
+         as
+        (
+
+SELECT DISTINCT
+    TRY_TO_DATE(SALES_DATE) AS DATE_KEY,
+    YEAR(TRY_TO_DATE(SALES_DATE)) AS YEAR_NUM,
+    MONTH(TRY_TO_DATE(SALES_DATE)) AS MONTH_NUM,
+    DAY(TRY_TO_DATE(SALES_DATE)) AS DAY_NUM,
+    QUARTER(TRY_TO_DATE(SALES_DATE)) AS QUARTER_NUM
+FROM SNOWFLAKE_LEARNING_DB.WALMART.stg_department
+WHERE TRY_TO_DATE(SALES_DATE) IS NOT NULL
+        );
+[0m20:33:32.399069 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.774 seconds
+[0m20:33:32.423868 [info ] [Thread-2 (]: 1 of 1 OK created sql table model WALMART_gold.walmart_date_dim ................ [[32mSUCCESS 1[0m in 0.85s]
+[0m20:33:32.424759 [debug] [Thread-2 (]: Finished running node model.walmart_project.walmart_date_dim
+[0m20:33:32.428228 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:33:32.428857 [debug] [Dummy-1   ]: Connection 'model.walmart_project.walmart_date_dim' was left open.
+[0m20:33:32.429383 [debug] [Dummy-1   ]: On model.walmart_project.walmart_date_dim: Close
+[0m20:33:32.429857 [debug] [Dummy-1   ]: Connection 'list_SNOWFLAKE_LEARNING_DB_WALMART' was left open.
+[0m20:33:32.430290 [debug] [Dummy-1   ]: On list_SNOWFLAKE_LEARNING_DB_WALMART: Close
+[0m20:33:32.430785 [info ] [Dummy-1   ]: 
+[0m20:33:32.431284 [info ] [Dummy-1   ]: Finished running 1 table model in 0 hours 0 minutes and 2.02 seconds (2.02s).
+[0m20:33:32.432129 [debug] [Dummy-1   ]: Command end result
+[0m20:33:32.455159 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:33:32.457235 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:33:32.463357 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:33:32.463858 [info ] [Dummy-1   ]: 
+[0m20:33:32.464472 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m20:33:32.465008 [info ] [Dummy-1   ]: 
+[0m20:33:32.465498 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m20:33:32.467232 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.4488633, "process_in_blocks": "0", "process_kernel_time": 0.93, "process_mem_max_rss": "492656", "process_out_blocks": "0", "process_user_time": 4.23}
+[0m20:33:32.467875 [debug] [Dummy-1   ]: Command `cli run` succeeded at 20:33:32.467610 after 3.45 seconds
+[0m20:33:32.468393 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:33:53.329657 | fabd583a-3524-4d1e-9526-f7957066c3f5 ==============================
+[0m20:33:53.329657 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:33:53.330670 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_gag0fk3w', 'debug': 'False', 'warn_error': 'None', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m20:33:53.538517 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:33:53.637257 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:33:54.177617 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:33:54.404341 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:33:54.405014 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:33:54.413315 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:33:54.600224 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:33:54.602627 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:33:54.650473 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m20:33:54.653106 [info ] [Dummy-1   ]: 
+[0m20:33:54.653737 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:33:54.654229 [info ] [Dummy-1   ]: 
+[0m20:33:54.655100 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:33:54.657704 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:33:54.768189 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:33:54.768905 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:33:54.769511 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:33:55.165260 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.396 seconds
+[0m20:33:55.174083 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART)
+[0m20:33:55.176241 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB_WALMART_gold'
+[0m20:33:55.190711 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:33:55.195001 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:33:55.195641 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:33:55.196195 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:33:55.197160 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:33:55.274272 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.077 seconds
+[0m20:33:55.279167 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:33:55.279762 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:33:55.365586 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.085 seconds
+[0m20:33:55.368005 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:33:55.368555 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:33:55.430893 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.062 seconds
+[0m20:33:55.584320 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.387 seconds
+[0m20:33:55.586543 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:33:55.587072 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART_gold
+    limit 10000
+    
+;
+[0m20:33:55.680130 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.092 seconds
+[0m20:33:55.682507 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:33:55.683078 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:33:55.757219 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.073 seconds
+[0m20:33:55.774741 [debug] [Thread-2 (]: Began running node model.walmart_project.walmart_fact_table
+[0m20:33:55.775672 [info ] [Thread-2 (]: 1 of 1 START sql table model WALMART_gold.walmart_fact_table ................... [RUN]
+[0m20:33:55.776436 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART, now model.walmart_project.walmart_fact_table)
+[0m20:33:55.777075 [debug] [Thread-2 (]: Began compiling node model.walmart_project.walmart_fact_table
+[0m20:33:55.786784 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.walmart_fact_table"
+[0m20:33:55.787666 [debug] [Thread-2 (]: Began executing node model.walmart_project.walmart_fact_table
+[0m20:33:55.824801 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.walmart_fact_table"
+[0m20:33:55.826233 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.walmart_fact_table"
+[0m20:33:55.826895 [debug] [Thread-2 (]: On model.walmart_project.walmart_fact_table: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.walmart_fact_table"} */
+create or replace transient table SNOWFLAKE_LEARNING_DB.WALMART_gold.walmart_fact_table
+         as
+        (
+
+SELECT
+    STORE_ID,
+    DEPT_ID,
+    SALES_DATE AS DATE_KEY,
+    WEEKLY_SALES,
+    IS_HOLIDAY
+FROM SNOWFLAKE_LEARNING_DB.WALMART.stg_department
+        );
+[0m20:33:57.293687 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.466 seconds
+[0m20:33:57.321509 [info ] [Thread-2 (]: 1 of 1 OK created sql table model WALMART_gold.walmart_fact_table .............. [[32mSUCCESS 1[0m in 1.54s]
+[0m20:33:57.322407 [debug] [Thread-2 (]: Finished running node model.walmart_project.walmart_fact_table
+[0m20:33:57.326697 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:33:57.327248 [debug] [Dummy-1   ]: Connection 'model.walmart_project.walmart_fact_table' was left open.
+[0m20:33:57.327756 [debug] [Dummy-1   ]: On model.walmart_project.walmart_fact_table: Close
+[0m20:33:57.328165 [debug] [Dummy-1   ]: Connection 'list_SNOWFLAKE_LEARNING_DB_WALMART_gold' was left open.
+[0m20:33:57.328585 [debug] [Dummy-1   ]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: Close
+[0m20:33:57.329165 [info ] [Dummy-1   ]: 
+[0m20:33:57.329671 [info ] [Dummy-1   ]: Finished running 1 table model in 0 hours 0 minutes and 2.67 seconds (2.67s).
+[0m20:33:57.330501 [debug] [Dummy-1   ]: Command end result
+[0m20:33:57.353669 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:33:57.355899 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:33:57.362463 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:33:57.362994 [info ] [Dummy-1   ]: 
+[0m20:33:57.363650 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m20:33:57.364119 [info ] [Dummy-1   ]: 
+[0m20:33:57.364681 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m20:33:57.366452 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 4.117899, "process_in_blocks": "0", "process_kernel_time": 0.79, "process_mem_max_rss": "483696", "process_out_blocks": "0", "process_user_time": 4.49}
+[0m20:33:57.367069 [debug] [Dummy-1   ]: Command `cli run` succeeded at 20:33:57.366828 after 4.12 seconds
+[0m20:33:57.367578 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 20:34:13.423754 | 031516ec-7cb7-4b4c-8215-e24f2022167f ==============================
+[0m20:34:13.423754 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m20:34:13.424797 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_7lhbol6m', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/tmp/dbt/logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt ', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'False'}
+[0m20:34:13.628680 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m20:34:13.724004 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m20:34:14.266889 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m20:34:14.493756 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:34:14.494411 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:34:14.502575 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Walmart Project
+[0m20:34:14.684225 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:34:14.686470 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:34:14.733190 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m20:34:14.735613 [info ] [Dummy-1   ]: 
+[0m20:34:14.736226 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m20:34:14.736790 [info ] [Dummy-1   ]: 
+[0m20:34:14.737759 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m20:34:14.740364 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m20:34:14.849402 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m20:34:14.850035 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m20:34:14.850519 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:34:15.250337 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.400 seconds
+[0m20:34:15.259003 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART_gold)
+[0m20:34:15.261361 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB_WALMART'
+[0m20:34:15.275278 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:34:15.279322 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:34:15.280093 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:34:15.280703 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m20:34:15.281619 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:34:15.347841 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.066 seconds
+[0m20:34:15.352919 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:34:15.353539 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART_gold
+    limit 10000
+    
+;
+[0m20:34:15.429964 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.076 seconds
+[0m20:34:15.432286 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m20:34:15.432947 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:34:15.498193 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.065 seconds
+[0m20:34:15.705812 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.424 seconds
+[0m20:34:15.707953 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:34:15.708513 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m20:34:15.800764 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.091 seconds
+[0m20:34:15.803070 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m20:34:15.803630 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m20:34:15.882267 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.078 seconds
+[0m20:34:15.901096 [debug] [Thread-2 (]: Began running node model.walmart_project.walmart_store_dim
+[0m20:34:15.902034 [info ] [Thread-2 (]: 1 of 1 START sql table model WALMART_gold.walmart_store_dim .................... [RUN]
+[0m20:34:15.902846 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART_gold, now model.walmart_project.walmart_store_dim)
+[0m20:34:15.903406 [debug] [Thread-2 (]: Began compiling node model.walmart_project.walmart_store_dim
+[0m20:34:15.913055 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.walmart_store_dim"
+[0m20:34:15.913952 [debug] [Thread-2 (]: Began executing node model.walmart_project.walmart_store_dim
+[0m20:34:15.950646 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.walmart_store_dim"
+[0m20:34:15.952011 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.walmart_store_dim"
+[0m20:34:15.952673 [debug] [Thread-2 (]: On model.walmart_project.walmart_store_dim: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.walmart_store_dim"} */
+create or replace transient table SNOWFLAKE_LEARNING_DB.WALMART_gold.walmart_store_dim
+         as
+        (
+
+SELECT DISTINCT
+    STORE_ID,
+    STORE_TYPE,
+    STORE_SIZE
+FROM SNOWFLAKE_LEARNING_DB.WALMART.stg_store
+        );
+[0m20:34:16.710469 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.757 seconds
+[0m20:34:16.739412 [info ] [Thread-2 (]: 1 of 1 OK created sql table model WALMART_gold.walmart_store_dim ............... [[32mSUCCESS 1[0m in 0.83s]
+[0m20:34:16.740316 [debug] [Thread-2 (]: Finished running node model.walmart_project.walmart_store_dim
+[0m20:34:16.744034 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m20:34:16.744708 [debug] [Dummy-1   ]: Connection 'model.walmart_project.walmart_store_dim' was left open.
+[0m20:34:16.745253 [debug] [Dummy-1   ]: On model.walmart_project.walmart_store_dim: Close
+[0m20:34:16.745722 [debug] [Dummy-1   ]: Connection 'list_SNOWFLAKE_LEARNING_DB_WALMART' was left open.
+[0m20:34:16.746186 [debug] [Dummy-1   ]: On list_SNOWFLAKE_LEARNING_DB_WALMART: Close
+[0m20:34:16.746673 [info ] [Dummy-1   ]: 
+[0m20:34:16.747195 [info ] [Dummy-1   ]: Finished running 1 table model in 0 hours 0 minutes and 2.01 seconds (2.01s).
+[0m20:34:16.748044 [debug] [Dummy-1   ]: Command end result
+[0m20:34:16.771415 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m20:34:16.773734 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m20:34:16.780318 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m20:34:16.780952 [info ] [Dummy-1   ]: 
+[0m20:34:16.781626 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m20:34:16.782128 [info ] [Dummy-1   ]: 
+[0m20:34:16.782650 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m20:34:16.784562 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.4407144, "process_in_blocks": "0", "process_kernel_time": 0.85, "process_mem_max_rss": "492720", "process_out_blocks": "0", "process_user_time": 4.34}
+[0m20:34:16.785360 [debug] [Dummy-1   ]: Command `cli run` succeeded at 20:34:16.785071 after 3.44 seconds
+[0m20:34:16.785977 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 07:24:03.142513 | b034ef34-3e76-4adf-84d5-0652822decae ==============================
+[0m07:24:03.142513 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m07:24:03.143409 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_yf1ikzxe', 'version_check': 'True', 'warn_error': 'None', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m07:24:03.341868 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m07:24:03.434587 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m07:24:03.976593 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m07:24:04.134509 [info ] [Dummy-1   ]: Unable to do partial parsing because a project config has changed
+[0m07:24:05.379524 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Did not find matching node for patch with name 'WALMART_DATE_DIM' in the 'models' section of file 'models/gold/schema.yml'
+[0m07:24:05.381612 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Did not find matching node for patch with name 'WALMART_STORE_DIM' in the 'models' section of file 'models/gold/schema.yml'
+[0m07:24:05.383124 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Did not find matching node for patch with name 'WALMART_FACT_TABLE' in the 'models' section of file 'models/gold/schema.yml'
+[0m07:24:05.563947 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.unique_WALMART_DATE_DIM_date_id.d046299e27' (models/gold/schema.yml) depends on a node named 'WALMART_DATE_DIM' in package '' which was not found
+[0m07:24:05.564730 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.not_null_WALMART_DATE_DIM_date_id.67071dfe2f' (models/gold/schema.yml) depends on a node named 'WALMART_DATE_DIM' in package '' which was not found
+[0m07:24:05.565323 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.unique_WALMART_STORE_DIM_store_id.9033b8456b' (models/gold/schema.yml) depends on a node named 'WALMART_STORE_DIM' in package '' which was not found
+[0m07:24:05.565908 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.not_null_WALMART_STORE_DIM_store_id.c6e745a2a0' (models/gold/schema.yml) depends on a node named 'WALMART_STORE_DIM' in package '' which was not found
+[0m07:24:05.566502 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.not_null_WALMART_FACT_TABLE_date_id.39f64dc059' (models/gold/schema.yml) depends on a node named 'WALMART_FACT_TABLE' in package '' which was not found
+[0m07:24:05.567046 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.relationships_WALMART_FACT_TABLE_date_id__date_id__ref_WALMART_DATE_DIM_.8d9edc98b2' (models/gold/schema.yml) depends on a node named 'WALMART_DATE_DIM' in package '' which was not found
+[0m07:24:05.567672 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.relationships_WALMART_FACT_TABLE_date_id__date_id__ref_WALMART_DATE_DIM_.8d9edc98b2' (models/gold/schema.yml) depends on a node named 'WALMART_FACT_TABLE' in package '' which was not found
+[0m07:24:05.568247 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.not_null_WALMART_FACT_TABLE_store_id.f5c4ee2fa1' (models/gold/schema.yml) depends on a node named 'WALMART_FACT_TABLE' in package '' which was not found
+[0m07:24:05.568802 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.relationships_WALMART_FACT_TABLE_store_id__store_id__ref_WALMART_STORE_DIM_.b99413c210' (models/gold/schema.yml) depends on a node named 'WALMART_STORE_DIM' in package '' which was not found
+[0m07:24:05.569391 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Test 'test.walmart_project.relationships_WALMART_FACT_TABLE_store_id__store_id__ref_WALMART_STORE_DIM_.b99413c210' (models/gold/schema.yml) depends on a node named 'WALMART_FACT_TABLE' in package '' which was not found
+[0m07:24:05.674003 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.walmart_project.staging
+[0m07:24:05.775272 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m07:24:05.777474 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m07:24:05.820361 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m07:24:05.822735 [info ] [Dummy-1   ]: 
+[0m07:24:05.823292 [info ] [Dummy-1   ]: Concurrency: 8 threads (target='dev')
+[0m07:24:05.823862 [info ] [Dummy-1   ]: 
+[0m07:24:05.824599 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m07:24:05.826944 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB'
+[0m07:24:05.999715 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB"
+[0m07:24:06.000326 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB"} */
+show terse schemas in database SNOWFLAKE_LEARNING_DB
+    limit 10000
+[0m07:24:06.000824 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:24:06.447865 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.447 seconds
+[0m07:24:06.456244 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB, now list_SNOWFLAKE_LEARNING_DB_WALMART_gold)
+[0m07:24:06.458214 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_LEARNING_DB_WALMART'
+[0m07:24:06.471760 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m07:24:06.476808 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m07:24:06.477402 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m07:24:06.477936 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m07:24:06.478886 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:24:06.552701 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.074 seconds
+[0m07:24:06.557411 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m07:24:06.557996 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART_gold
+    limit 10000
+    
+;
+[0m07:24:06.665776 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.107 seconds
+[0m07:24:06.668084 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"
+[0m07:24:06.668638 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART_gold: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART_gold"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m07:24:06.744024 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.075 seconds
+[0m07:24:06.887212 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.408 seconds
+[0m07:24:06.889328 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m07:24:06.889867 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+show objects in SNOWFLAKE_LEARNING_DB.WALMART
+    limit 10000
+    
+;
+[0m07:24:07.004246 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.114 seconds
+[0m07:24:07.006504 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_LEARNING_DB_WALMART"
+[0m07:24:07.007047 [debug] [ThreadPool]: On list_SNOWFLAKE_LEARNING_DB_WALMART: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_LEARNING_DB_WALMART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m07:24:07.078320 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.071 seconds
+[0m07:24:07.097003 [debug] [Thread-2 (]: Began running node model.walmart_project.walmart_date_dim
+[0m07:24:07.097900 [info ] [Thread-2 (]: 1 of 1 START sql table model WALMART_gold.walmart_date_dim ..................... [RUN]
+[0m07:24:07.098655 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SNOWFLAKE_LEARNING_DB_WALMART_gold, now model.walmart_project.walmart_date_dim)
+[0m07:24:07.099187 [debug] [Thread-2 (]: Began compiling node model.walmart_project.walmart_date_dim
+[0m07:24:07.108560 [debug] [Thread-2 (]: Writing injected SQL for node "model.walmart_project.walmart_date_dim"
+[0m07:24:07.109380 [debug] [Thread-2 (]: Began executing node model.walmart_project.walmart_date_dim
+[0m07:24:07.142831 [debug] [Thread-2 (]: Writing runtime sql for node "model.walmart_project.walmart_date_dim"
+[0m07:24:07.144470 [debug] [Thread-2 (]: Using snowflake connection "model.walmart_project.walmart_date_dim"
+[0m07:24:07.145107 [debug] [Thread-2 (]: On model.walmart_project.walmart_date_dim: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "walmart_project", "target_name": "dev", "node_id": "model.walmart_project.walmart_date_dim"} */
+create or replace transient table SNOWFLAKE_LEARNING_DB.WALMART_gold.walmart_date_dim
+         as
+        (
+
+SELECT DISTINCT
+    TRY_TO_DATE(SALES_DATE) AS DATE_KEY,
+    YEAR(TRY_TO_DATE(SALES_DATE)) AS YEAR_NUM,
+    MONTH(TRY_TO_DATE(SALES_DATE)) AS MONTH_NUM,
+    DAY(TRY_TO_DATE(SALES_DATE)) AS DAY_NUM,
+    QUARTER(TRY_TO_DATE(SALES_DATE)) AS QUARTER_NUM
+FROM SNOWFLAKE_LEARNING_DB.WALMART.stg_department
+WHERE TRY_TO_DATE(SALES_DATE) IS NOT NULL
+        );
+[0m07:24:08.422347 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.277 seconds
+[0m07:24:08.449207 [info ] [Thread-2 (]: 1 of 1 OK created sql table model WALMART_gold.walmart_date_dim ................ [[32mSUCCESS 1[0m in 1.35s]
+[0m07:24:08.450064 [debug] [Thread-2 (]: Finished running node model.walmart_project.walmart_date_dim
+[0m07:24:08.453638 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m07:24:08.454144 [debug] [Dummy-1   ]: Connection 'model.walmart_project.walmart_date_dim' was left open.
+[0m07:24:08.454634 [debug] [Dummy-1   ]: On model.walmart_project.walmart_date_dim: Close
+[0m07:24:08.455073 [debug] [Dummy-1   ]: Connection 'list_SNOWFLAKE_LEARNING_DB_WALMART' was left open.
+[0m07:24:08.455600 [debug] [Dummy-1   ]: On list_SNOWFLAKE_LEARNING_DB_WALMART: Close
+[0m07:24:08.456086 [info ] [Dummy-1   ]: 
+[0m07:24:08.456585 [info ] [Dummy-1   ]: Finished running 1 table model in 0 hours 0 minutes and 2.63 seconds (2.63s).
+[0m07:24:08.457372 [debug] [Dummy-1   ]: Command end result
+[0m07:24:08.483125 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m07:24:08.485310 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m07:24:08.491293 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m07:24:08.491905 [info ] [Dummy-1   ]: 
+[0m07:24:08.492570 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m07:24:08.493064 [info ] [Dummy-1   ]: 
+[0m07:24:08.493565 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m07:24:08.495294 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 5.429942, "process_in_blocks": "0", "process_kernel_time": 0.91, "process_mem_max_rss": "541120", "process_out_blocks": "0", "process_user_time": 5.5}
+[0m07:24:08.496024 [debug] [Dummy-1   ]: Command `cli run` succeeded at 07:24:08.495756 after 5.43 seconds
+[0m07:24:08.496553 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 07:33:51.534972 | 8defd0bd-7ca4-49ad-8bee-8db8fb20616b ==============================
+[0m07:33:51.534972 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m07:33:51.535779 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_dr3yo279', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m07:33:51.721031 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m07:33:51.807599 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m07:33:52.349748 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m07:33:52.546323 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m07:33:52.546890 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m07:33:52.605063 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.walmart_project.staging
+[0m07:33:52.730792 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m07:33:52.732628 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m07:33:52.787666 [info ] [Dummy-1   ]: Found 8 models, 6 sources, 474 macros
+[0m07:33:52.789520 [warn ] [Dummy-1   ]: Nothing to do. Try checking your model configs and model specification args
+[0m07:33:52.791444 [debug] [Dummy-1   ]: Command end result
+[0m07:33:52.814051 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m07:33:52.815851 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m07:33:52.818927 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m07:33:52.820630 [debug] [Dummy-1   ]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.3594443, "process_in_blocks": "0", "process_kernel_time": 0.88, "process_mem_max_rss": "418084", "process_out_blocks": "0", "process_user_time": 3.59}
+[0m07:33:52.821214 [debug] [Dummy-1   ]: Command `cli test` succeeded at 07:33:52.820984 after 1.36 seconds
+[0m07:33:52.821853 [debug] [Dummy-1   ]: Flushing usage events

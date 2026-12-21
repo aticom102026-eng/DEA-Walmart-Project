@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: walmart_bronze
+    database: SNOWFLAKE_LEARNING_DB
+    schema: WALMART
+    tables:
+      - name: DEPARTMENT_RAW
+      - name: FACT_RAW
+      - name: STORES_RAW

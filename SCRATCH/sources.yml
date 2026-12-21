@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: walmart_bronze
+    schema: BRONZE
+    tables:
+      - name: WALMART_DATE_RAW
+      - name: WALMART_STORE_RAW
+      - name: WALMART_SALES_RAW

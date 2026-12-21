@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: WALMART_DATE_DIM
+    description: "Date dimension table for Walmart retail analytics."
+    columns:
+      - name: 'date_id'
+        tests:
+          - unique
+          - not_null
+
+  - name: WALMART_STORE_DIM
+    description: "Store and department dimension table."
+    columns:
+      - name: 'store_id'
+        tests:
+          - unique
+          - not_null
+
+  - name: WALMART_FACT_TABLE
+    description: "Central fact table containing weekly Walmart store sales."
+    columns:
+      - name: 'date_id'
+        tests:
+          - not_null
+          - relationships:
+              to: ref('WALMART_DATE_DIM')
+              field: 'date_id'
+      - name: 'store_id'
+        tests:
+          - not_null
+          - relationships:
+              to: ref('WALMART_STORE_DIM')
+              field: 'store_id'
