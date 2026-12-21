@@ -18,6 +18,8 @@ An end-to-end analytics engineering project built natively inside **Snowflake (S
 
 ## Architecture Overview
 
+![Architecture](images/architecture.png)
+
 ```text
 Raw CSV Files (data/)
         │
@@ -107,7 +109,7 @@ Before powering downstream reports, the `WALMART_GOLD` star schema is verified w
 * Total sales breakdown by store
 * Holiday vs. non-holiday sales comparison
 
-![Walmart Sales Dashboard](images/dashboard.png)
+![Walmart Sales Dashboard](images/data_visualizations.png)
 
 ## How to Reproduce in Snowsight
 
