@@ -100,8 +100,6 @@ Before powering downstream reports, the `WALMART_GOLD` star schema is verified w
 | **Primary Key Uniqueness** | `WALMART_DATE_DIM`, `WALMART_STORE_DIM` | dbt `unique` & `not_null` tests | 0 duplicate or null keys |
 | **Referential Integrity** | `WALMART_FACT_TABLE` -> Dimensions | dbt `relationships` test (`LEFT JOIN`) | 0 orphan foreign keys |
 
-![dbt Lineage DAG and Test Results](images/dbt_dag.png)
-
 ## Python Reporting (using mapplotlib.pyplot, seaborn libraries)
 
 Also, `reporting/streamlit_app.py` connects directly through Snowflake's active Snowpark session (`get_active_session()`) with no hardcoded credentials. It joins `WALMART_FACT_TABLE` with `WALMART_DATE_DIM` and `WALMART_STORE_DIM` to display:
