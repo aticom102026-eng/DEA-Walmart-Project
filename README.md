@@ -108,7 +108,7 @@ Also, `reporting/streamlit_app.py` connects directly through Snowflake's active 
 * Total sales breakdown by store
 * Holiday vs. non-holiday sales comparison
 
-![Walmart Sales Data Visualizations](images/data_visualizations.png)
+![Walmart Sales Data Visualizations](https://github.com/aticom102026-eng/DEA-Walmart-Project/blob/main/images/data-visualizations.png)
 
 ## How to Reproduce in Snowsight
 
