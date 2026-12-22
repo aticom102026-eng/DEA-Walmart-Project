@@ -117,7 +117,7 @@ Python code in charts/charts.ipynb renders data visualizations.  Also, `reportin
 3. **Build Models:** Open any `.sql` model file to reveal the bottom dbt command bar, select **`Run`**, and execute to build the staging views and Gold tables.
 4. **Run Validation Tests:** Switch the bottom dbt command dropdown to **`Test`** and execute to run all `unique`, `not_null`, and `relationships` checks in `dbt/models/gold/schema.yml`. Inspect results in the **Output** and **DAG** tabs.
 5. **Launch the Report:** Navigate to **charts folder, and click **Run**.
-6. The \images folder will show images of the data visualizations.
+6. The \images folder will show images of the architecture and data visualizations.
 
 
 -- End --
