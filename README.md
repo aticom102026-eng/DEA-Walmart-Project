@@ -77,7 +77,7 @@ walmart-project/
 
 * **Cloud Data Platform:** Snowflake (`SNOWFLAKE_LEARNING_DB`, schema `WALMART_GOLD`)
 * **Transformation & Testing:** dbt Projects on Snowflake (Snowsight Workspaces)
-* **Reporting & Visualization:** Python, Snowpark, pandas, and Streamlit in Snowflake
+* **Reporting & Visualization:** Python, pandas, and mapplotlib, pyplot, and seaborn libraries.
 * **Version Control:** Git & GitHub
 
 ## Data Model (Gold Star Schema)
@@ -104,13 +104,13 @@ Before powering downstream reports, the `WALMART_GOLD` star schema is verified w
 
 ## Python Reporting (using mapplotlib.pyplot, seaborn libraries)
 
-`reporting/streamlit_app.py` connects directly through Snowflake's active Snowpark session (`get_active_session()`) with no hardcoded credentials. It joins `WALMART_FACT_TABLE` with `WALMART_DATE_DIM` and `WALMART_STORE_DIM` to display:
+Also, `reporting/streamlit_app.py` connects directly through Snowflake's active Snowpark session (`get_active_session()`) with no hardcoded credentials. It joins `WALMART_FACT_TABLE` with `WALMART_DATE_DIM` and `WALMART_STORE_DIM` to display:
 
 * Total weekly sales, active store count, and holiday record KPIs
 * Total sales breakdown by store
 * Holiday vs. non-holiday sales comparison
 
-![Walmart Sales Dashboard](images/data_visualizations.png)
+![Walmart Sales Data Visualizations](images/data_visualizations.png)
 
 ## How to Reproduce in Snowsight
 
@@ -122,4 +122,4 @@ Before powering downstream reports, the `WALMART_GOLD` star schema is verified w
 6. The \images folder will show images of the data visualizations.
 
 
-
+-- End --
