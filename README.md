@@ -14,7 +14,7 @@ Build dimension and fact tables in Snowflake using dbt and use Python for data v
 
 CSV Files ↓ Snowflake Raw Tables ↓ DBT Transformations ↓ Dimension Tables Fact Tables ↓ Python Visualizations
 
-An end-to-end analytics engineering project built natively inside **Snowflake (Snowsight)** using **dbt Projects on Snowflake** and **Streamlit in Snowflake**. Raw Walmart retail data is transformed into a validated Gold star schema (`SNOWFLAKE_LEARNING_DB.WALMART_GOLD`) and surfaced through interactive Python sales reports.
+An end-to-end analytics engineering project built natively inside **Snowflake (Snowsight)** using **dbt Projects on Snowflake** and Python for data visualization.  **Streamlit in Snowflake** is viable for data visualization also . Raw Walmart retail data is transformed into a validated Gold star schema (`SNOWFLAKE_LEARNING_DB.WALMART_GOLD`), Python and pyplot, seaborn libraries help with rendering sales reports.
 
 ## Architecture Overview
 
