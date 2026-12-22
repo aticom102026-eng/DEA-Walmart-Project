@@ -102,7 +102,7 @@ Before powering downstream reports, the `WALMART_GOLD` star schema is verified w
 
 ## Python Reporting (using mapplotlib.pyplot, seaborn libraries)
 
-Also, `reporting/streamlit_app.py` connects directly through Snowflake's active Snowpark session (`get_active_session()`) with no hardcoded credentials. It joins `WALMART_FACT_TABLE` with `WALMART_DATE_DIM` and `WALMART_STORE_DIM` to display:
+Python code in charts/charts.ipynb renders data visualizations.  Also, `reporting/streamlit_app.py` connects directly through Snowflake's active Snowpark session (`get_active_session()`) with no hardcoded credentials. It joins `WALMART_FACT_TABLE` with `WALMART_DATE_DIM` and `WALMART_STORE_DIM` to display:
 
 * Total weekly sales, active store count, and holiday record KPIs
 * Total sales breakdown by store
